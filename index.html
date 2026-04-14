@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+   <html>
+    <head>
+        <title>Latihan Markup</title>
+        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.js"></script>
+
+    <script>
+      $(document).ready(function(){
+        $(".slider").bxSlider();
+      });
+    </script>
+    </head>
+    <body>
+        <div id="wrapper">
+                <div id="header">
+                        <img src="images/ariona logo.jpg" width="20" alt="logo" />
+
+                        <ul id="menu-utama">
+                                <li><a href="">HOME</a></li>
+                                <li><a href="">TUTORIAL</a></li>
+                                <li><a href="">VIDEO</a></li>
+                        </ul>
+                        <form>
+                                <input type="text" name="search" />
+                        </form>
+                </div><!--Penutup div "header"-->
+
+                <div id="daftar-artikel">
+                        <div class="artikel">
+                            <img src="images/komodo.jpg" width="300"
+                            alt="Gambar Artikel" />
+                            <h1>Pulau Komodo</h1>
+                            <b>Jan 12, 2021</b> <b>Views : 3,487,497</b>
+                            <p>Pulau komodo adalah pulau dengan hewan puba satu-satunya yang ada di indonesia.</p>
+                            <a href=""></a>
+                </div><!--Penutup div "Artikel"-->
+                        <div class="artikel">
+                        <img src="images/bali.jpg" width="400"
+                        alt="Gambar Artikel" />
+                        <h1>Bali</h1>
+                        <b>Jun 12, 2018</b><b>views: 3,487,497</b>
+                        <p>Pulau bali adalah pulau dengan nuansa alam yang indah.</p>
+                        <a href="">Watch This</a>
+
+                            <img src="images/beach.jpg" width="300"
+                            alt="Gambar Artikel" />
+                            <h1>Pink Beach</h1>
+                            <b>Okt 3, 2022</b> <b>Views : 3,487,497</b>
+                            <p>Pantai dengan pasir berwarna pink yang ada di indonesia.</p>
+                            <a href=""></a>
+
+                                    <div id="sidebar">
+                <h2>Alam indonesia</h2>
+                <p>Indonesia memiliki alam  yang kaya dan sangat indah, seperti di negri dongeng.</p>
+                <h2></h2>
+                <ul>
+                        <li><a href="">HTML dan CSS</a></li>
+                        <li><a href="">Javascript</a></li>
+                        <li><a href="">Photoshop</a></li>
+                        <li><a href="">Inspirasi</a></li>
+                        <li><a href="">Berita</a></li>
+                        <li><a href="">Off Topic</a></li>
+                </ul>
+                </div><!--Penutup div "artikel"-->                 
+        </div><!--Penutup div "daftar-artikel"-->
+
+        <div id="footer">
+                <p>ariona.net copyright 2012 by Ariona, Rian</p>
+        </div><!--Penutup div "wrapper"-->
+          <div class="slider">
+      <div>
+        <img src="images/gunung.jpg">
+      </div>
+      <div>
+        <img src="images/rinjani.jpg"
+      </div>
+    </div>
+    </body>
+   </html>
